@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop",
+      "image": "https://via.placeholder.com/200",
+      "price": 999,
+      "isSoldOut": false
+    },
+    {
+      "id": "2",
+      "name": "Phone",
+      "image": "https://via.placeholder.com/200",
+      "price": 599,
+      "isSoldOut": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
